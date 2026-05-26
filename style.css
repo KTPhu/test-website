@@ -1,0 +1,289 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  /* background:#6e86d6;
+  padding:20px; */
+  color:#111;
+  min-width: 800px;
+  overflow-x: auto;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+.top-bar{
+  background:#f8c8df;
+  text-align:center;
+  padding:12px;
+  font-size:12px;
+  letter-spacing:2px;
+  font-weight:600;
+}
+
+.header{
+  background:#fff;
+  padding:30px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.logo{
+  font-family:'DM Serif Display',serif;
+  font-size:42px;
+}
+
+.nav{
+  display:flex;
+  gap:30px;
+  margin-top:20px;
+  width:100%;
+  justify-content:center;
+  padding-top:20px;
+  border-top:2px solid #d9e7ff;
+}
+
+.nav a{
+  font-size:13px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+}
+
+.header-links{
+  display:flex;
+  gap:20px;
+  font-size:13px;
+  text-transform:uppercase;
+}
+
+.hero{
+  background:#f5f1e7;
+  padding:80px 200px;
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  overflow:hidden;
+  gap:20px;
+}
+
+.hero-left img{
+  width:500px;
+  z-index:2;
+  /* border:15px solid #f8c8df; */
+}
+
+.hero-center{
+  text-align:center;
+  z-index:2;
+}
+
+.hero-center h1{
+  font-family:'DM Serif Display',serif;
+  font-size:78px;
+  line-height:1;
+  margin-bottom:30px;
+}
+
+.btn{
+  border:none;
+  padding:14px 30px;
+  border-radius:30px;
+  background:#dce6cc;
+  cursor:pointer;
+  font-weight:600;
+  letter-spacing:1px;
+}
+
+.shape{
+  position:absolute;
+  border-radius:50%;
+  opacity:.8;
+}
+
+.shape1{
+  width:200px;
+  height:200px;
+  background:#c9d77d;
+  top:100px;
+  right:-60px;
+  z-index:1;
+}
+
+.shape2{
+  width:120px;
+  height:120px;
+  background:#c9e3ff;
+  bottom:80px;
+  right:120px;
+  z-index:1;
+}
+
+.shape3{
+  width:100px;
+  height:300px;
+  background:#ffb6dc;
+  left:30px;
+  bottom:0;
+  border-radius:50px;
+  z-index:1;
+}
+
+.products{
+  background:#fff;
+  padding:80px 60px;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:60px;
+  letter-spacing:4px;
+  font-size:14px;
+}
+
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:40px;
+}
+
+.product-card{
+  text-align:center;
+}
+
+.product-card img{
+  height:320px;
+  object-fit:cover;
+  border:10px solid #dfeadf;
+}
+
+.product-card h4{
+  margin-top:25px;
+  font-family:'DM Serif Display',serif;
+  font-size:34px;
+}
+
+.product-card p{
+  margin-top:10px;
+  letter-spacing:2px;
+}
+
+.about{
+  background:#f5f1e7;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+
+.about-text{
+  padding:100px 80px;
+}
+
+.about-text h2{
+  font-family:'DM Serif Display',serif;
+  font-size:60px;
+  margin-bottom:25px;
+}
+
+.about-text p{
+  line-height:1.9;
+  margin-bottom:30px;
+  max-width:450px;
+}
+
+.pink-btn{
+  background:#ffb6dc;
+}
+
+.about-art{
+  background:#cfdccc;
+  min-height:500px;
+  position:relative;
+  overflow:hidden;
+}
+
+.abstract{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at top left,#ffd166 0 10%,transparent 11%),
+    radial-gradient(circle at bottom right,#ffb6dc 0 10%,transparent 11%),
+    radial-gradient(circle at center,#c9e3ff 0 10%,transparent 11%);
+}
+
+.footer{
+  background:#c9d77d;
+  padding:60px;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+  gap:40px;
+}
+
+.footer-logo{
+  font-family:'DM Serif Display',serif;
+  font-size:32px;
+}
+
+.footer-links{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.footer-links h4,
+.newsletter h4{
+  margin-bottom:15px;
+  font-family:'DM Serif Display',serif;
+  font-size:28px;
+}
+
+.newsletter input{
+  width:100%;
+  padding:14px;
+  border:none;
+  margin-bottom:15px;
+  outline:none;
+}
+
+.newsletter button{
+  background:#6e86d6;
+  color:white;
+  border:none;
+  padding:14px 24px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+@media(max-width:900px){
+
+  .hero,
+  .about,
+  .footer{
+    grid-template-columns:1fr;
+  }
+
+  .product-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero-center h1{
+    font-size:50px;
+  }
+
+  .header{
+    padding:30px;
+  }
+}
